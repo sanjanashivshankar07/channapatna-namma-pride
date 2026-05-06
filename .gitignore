@@ -1,0 +1,25 @@
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Firebase — NEVER commit real credentials
+# Replace app/google-services.json with your own from Firebase Console
+# The file in this repo is a placeholder only
+app/google-services.json
+
+# Keystore files
+*.jks
+*.keystore
+release/
+
+# OS
+Thumbs.db
