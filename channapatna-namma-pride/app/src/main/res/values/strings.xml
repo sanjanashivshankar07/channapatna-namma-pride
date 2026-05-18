@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Channapatna-Namma</string>
+    <string name="app_tagline">Authenticity · Heritage · Pride</string>
+    <string name="app_tagline_kannada">ನಮ್ಮ ಹೆಮ್ಮೆ · ಜಿ.ಐ. ಟ್ಯಾಗ್ ರಕ್ಷಕ</string>
+
+    <!-- Verify Screen -->
+    <string name="verify_title">Verify Your Toy</string>
+    <string name="verify_hint">Enter 6-digit Toy ID</string>
+    <string name="verify_btn">Verify Authenticity</string>
+    <string name="gi_verified">✓ GI Verified</string>
+    <string name="authentic_message">✓ AUTHENTIC CHANNAPATNA TOY — GI TAG PROTECTED</string>
+    <string name="authentic_kannada">ನಿಜವಾದ ಚನ್ನಪಟ್ಟಣ ಆಟಿಕೆ</string>
+    <string name="experience_label">Experience: %s</string>
+    <string name="toys_made_label">Toys Made: %s</string>
+    <string name="toy_id_label">ID: #%s</string>
+
+    <!-- Error Messages -->
+    <string name="error_empty_id">Please enter a toy ID.</string>
+    <string name="error_invalid_id_length">ID must be exactly 6 digits.</string>
+    <string name="error_not_found">⚠ Invalid ID. This toy cannot be verified. Beware of counterfeits!</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+
+    <!-- How It\'s Made -->
+    <string name="howmade_title">The Art of Channapatna</string>
+    <string name="wood_title">The Hale Wood (Ivory Wood)</string>
+    <string name="step1_title">Wood Selection</string>
+    <string name="step1_desc">Artisans hand-select seasoned Hale Wood logs dried for 6+ months to prevent cracking.</string>
+    <string name="step2_title">Lathe Turning</string>
+    <string name="step2_desc">Wood is shaped on a hand or foot-powered lathe using chisels — a skill passed down generations.</string>
+    <string name="step3_title">Lac Application</string>
+    <string name="step3_desc">Lac sticks are pressed against spinning wood. Friction heat melts the lac, applying vibrant natural colour.</string>
+    <string name="step4_title">Polishing</string>
+    <string name="step4_desc">Dry grass or cloth polishes the toy to a glossy finish. The lac itself is the varnish.</string>
+    <string name="step5_title">GI Tagging</string>
+    <string name="step5_desc">Each verified toy receives a unique 6-digit GI authentication tag linking buyer to maker.</string>
+
+    <!-- Meet the Maker -->
+    <string name="makers_title">Verified Workshops</string>
+    <string name="map_title">5 Workshop Pins Near Channapatna</string>
+
+    <!-- Catalog -->
+    <string name="catalog_title">Toy Catalog</string>
+    <string name="price_format">₹%d</string>
+    <string name="category_all">All</string>
+    <string name="category_animals">Animals</string>
+    <string name="category_vehicles">Vehicles</string>
+    <string name="category_puzzles">Puzzles</string>
+    <string name="category_dolls">Dolls</string>
+
+    <!-- Nav -->
+    <string name="nav_verify">Verify</string>
+    <string name="nav_howmade">How Made</string>
+    <string name="nav_makers">Makers</string>
+    <string name="nav_catalog">Catalog</string>
+</resources>

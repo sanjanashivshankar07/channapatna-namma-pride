@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_verify"
+        android:icon="@drawable/ic_shield_check"
+        android:title="@string/nav_verify" />
+
+    <item
+        android:id="@+id/nav_howmade"
+        android:icon="@drawable/ic_tools"
+        android:title="@string/nav_howmade" />
+
+    <item
+        android:id="@+id/nav_makers"
+        android:icon="@drawable/ic_map_pin"
+        android:title="@string/nav_makers" />
+
+    <item
+        android:id="@+id/nav_catalog"
+        android:icon="@drawable/ic_shopping_bag"
+        android:title="@string/nav_catalog" />
+
+</menu>

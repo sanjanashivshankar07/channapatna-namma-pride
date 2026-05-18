@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "artisans": {
+      ".read": true,
+      ".write": false
+    },
+    "toys": {
+      ".read": true,
+      ".write": false
+    },
+    "workshops": {
+      ".read": true,
+      ".write": false
+    }
+  }
+}
