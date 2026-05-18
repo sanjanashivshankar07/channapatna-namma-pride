@@ -7,7 +7,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
     <style>
         :root {
             --wood: #5D4037;
@@ -127,7 +126,7 @@
                 <input type="text" id="toyIdInput" maxlength="6" placeholder="000000"
                     class="w-full p-4 text-center text-4xl font-mono font-bold bg-gray-50 border border-gray-100 rounded-2xl focus:ring-2 focus:ring-red-100 outline-none transition-all mb-6">
 
-                <button onclick="verifyToy()" class="w-full py-4 btn-lac text-lg">
+                <button class="w-full py-4 btn-lac text-lg">
                     Verify Authenticity
                 </button>
             </div>
@@ -143,9 +142,9 @@
         <section id="screen-catalog" class="screen space-y-6">
             <h2 class="text-2xl font-extrabold text-gray-800">Toy Collection</h2>
             <div class="flex space-x-3 overflow-x-auto pb-2 no-scrollbar">
-                <button onclick="loadCatalog('all', this)" class="tab-btn active flex-shrink-0">All</button>
-                <button onclick="loadCatalog('animals', this)" class="tab-btn flex-shrink-0">Animals</button>
-                <button onclick="loadCatalog('dolls', this)" class="tab-btn flex-shrink-0">Dolls</button>
+                <button class="tab-btn active flex-shrink-0">All</button>
+                <button class="tab-btn flex-shrink-0">Animals</button>
+                <button class="tab-btn flex-shrink-0">Dolls</button>
             </div>
             <div id="catalog-list" class="grid grid-cols-2 gap-5"></div>
         </section>
@@ -193,28 +192,28 @@
 
     <!-- Navigation -->
     <nav class="fixed bottom-0 max-w-md w-full bg-white h-20 border-t border-gray-100 flex justify-around items-center px-4 z-50 shadow-lg">
-        <button onclick="navTo('verify')" id="nav-verify" class="nav-active flex flex-col items-center flex-1 py-2 text-gray-400">
+        <button id="nav-verify" class="nav-active flex flex-col items-center flex-1 py-2 text-gray-400">
             <i class="fas fa-certificate text-xl"></i>
             <span class="text-[10px] font-bold mt-1 uppercase tracking-wider">Verify</span>
             <div class="nav-indicator"></div>
         </button>
-        <button onclick="navTo('catalog')" id="nav-catalog" class="flex flex-col items-center flex-1 py-2 text-gray-400">
+        <button id="nav-catalog" class="flex flex-col items-center flex-1 py-2 text-gray-400">
             <i class="fas fa-th-large text-xl"></i>
             <span class="text-[10px] font-bold mt-1 uppercase tracking-wider">Gallery</span>
             <div class="nav-indicator"></div>
         </button>
-        <button onclick="navTo('makers')" id="nav-makers" class="flex flex-col items-center flex-1 py-2 text-gray-400">
+        <button id="nav-makers" class="flex flex-col items-center flex-1 py-2 text-gray-400">
             <i class="fas fa-hammer text-xl"></i>
             <span class="text-[10px] font-bold mt-1 uppercase tracking-wider">Masters</span>
             <div class="nav-indicator"></div>
         </button>
-        <button onclick="navTo('howmade')" id="nav-howmade" class="flex flex-col items-center flex-1 py-2 text-gray-400">
+        <button id="nav-howmade" class="flex flex-col items-center flex-1 py-2 text-gray-400">
             <i class="fas fa-palette text-xl"></i>
             <span class="text-[10px] font-bold mt-1 uppercase tracking-wider">Story</span>
             <div class="nav-indicator"></div>
         </button>
     </nav>
 
-    <script src="app.js"></script>
+    <script type="module" src="/src/main.js"></script>
 </body>
 </html>
